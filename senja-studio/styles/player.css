@@ -1,9 +1,0 @@
-/* The player bar picks up the horizon. */
-[data-player-bar] {
-  border-top-color: color-mix(in oklab, var(--senja-a) 45%, transparent) !important;
-  background:
-    linear-gradient(90deg,
-      color-mix(in oklab, var(--senja-c) 22%, transparent),
-      color-mix(in oklab, var(--senja-b) 16%, transparent),
-      color-mix(in oklab, var(--senja-a) 18%, transparent));
-}
