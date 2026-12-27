@@ -1,0 +1,10 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "halo",
+  "name": "Halo",
+  "version": "0.1.0",
+  "description": "Contoh terkecil: satu perintah, satu tombol, satu tes.",
+  "author": "abdullpg",
+  "permissions": ["toast", "panel"]
+}

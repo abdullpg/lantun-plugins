@@ -1,0 +1,8 @@
+target/
+*.key
+.lantun/
+# hasil kemas; yang dibagikan ada di repo abdullpg/data
+/dist/
+/index.json
+/SHA256SUMS
+/list.json

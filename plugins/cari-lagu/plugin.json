@@ -1,0 +1,13 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "cari-lagu",
+  "name": "Cari di Web",
+  "version": "1.0.0",
+  "description": "Mencari chord, arti lirik, atau halaman Genius untuk lagu yang sedang diputar.",
+  "author": "abdullpg",
+  "permissions": [
+    "links",
+    "toast"
+  ]
+}

@@ -1,0 +1,9 @@
+# SDK, alat kemas, contoh, dan sumber plugin resmi Lantun.
+[workspace]
+members = ["sdk", "tool", "contoh/*", "plugins/*"]
+resolver = "2"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

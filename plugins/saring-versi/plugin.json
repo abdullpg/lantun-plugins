@@ -1,0 +1,14 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "saring-versi",
+  "name": "Saring Versi",
+  "version": "1.0.0",
+  "description": "Melewati versi yang tidak kamu minta: sped up, slowed, nightcore, 8D, live, karaoke, remix.",
+  "author": "abdullpg",
+  "permissions": [
+    "toast",
+    "skip",
+    "panel"
+  ]
+}

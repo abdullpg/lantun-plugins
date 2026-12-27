@@ -1,0 +1,18 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "info-artis",
+  "name": "Contoh: Info Artis",
+  "version": "1.0.0",
+  "description": "Cari artis yang sedang diputar di MusicBrainz, buka halamannya, atau simpan infonya.",
+  "author": "abdullpg",
+  "permissions": [
+    "toast",
+    "network",
+    "links",
+    "files"
+  ],
+  "hosts": [
+    "musicbrainz.org"
+  ]
+}

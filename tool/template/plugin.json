@@ -1,0 +1,10 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "__ID__",
+  "name": "__NAME__",
+  "version": "0.1.0",
+  "description": "Satu kalimat tentang plugin ini.",
+  "author": "Nama Anda",
+  "permissions": ["toast", "panel"]
+}

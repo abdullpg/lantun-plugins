@@ -1,0 +1,14 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "salin-lirik",
+  "name": "Salin Lirik",
+  "version": "1.0.0",
+  "description": "Menyalin lirik lagu yang sedang diputar, lengkap dengan judul dan artisnya.",
+  "author": "abdullpg",
+  "permissions": [
+    "lyrics",
+    "copy",
+    "toast"
+  ]
+}
