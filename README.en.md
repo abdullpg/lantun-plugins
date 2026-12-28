@@ -12,7 +12,7 @@ examples and the sources of the official plugins. Ready-to-install builds live i
 | `tool/` | `lantun-pack`: makes a key or a new plugin, packs, signs and writes the list |
 | `contoh/halo` | start here: one command, one switch, one test |
 | `contoh/info-artis` | example of asking a website, opening a link and saving a file |
-| `plugins/` | official plugins: [Version filter](plugins/saring-versi), [Copy lyrics](plugins/salin-lirik), [Search the web](plugins/cari-lagu) |
+| `plugins/` | official plugins: [Version filter](plugins/saring-versi), [Copy lyrics](plugins/salin-lirik), [Search the web](plugins/cari-lagu), [Word-by-word lyrics](plugins/lirik-per-kata) |
 
 The plugins' own interface is in Indonesian.
 

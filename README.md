@@ -12,7 +12,7 @@ sumber plugin resmi. Plugin yang sudah jadi dan tinggal dipasang ada di
 | `tool/` | `lantun-pack`: bikin kunci, kerangka plugin, kemas, tanda tangan, tulis daftar |
 | `contoh/halo` | mulai dari sini: satu perintah, satu tombol, satu tes |
 | `contoh/info-artis` | contoh bertanya ke internet, membuka tautan, dan menyimpan berkas |
-| `plugins/` | plugin resmi: [Saring Versi](plugins/saring-versi), [Salin Lirik](plugins/salin-lirik), [Cari di Web](plugins/cari-lagu) |
+| `plugins/` | plugin resmi: [Saring Versi](plugins/saring-versi), [Salin Lirik](plugins/salin-lirik), [Cari di Web](plugins/cari-lagu), [Lirik Per Kata](plugins/lirik-per-kata) |
 
 ## Yang sudah bawaan Lantun
 

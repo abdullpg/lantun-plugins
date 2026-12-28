@@ -1,0 +1,18 @@
+{
+  "kind": "lantun-plugin",
+  "api": 2,
+  "id": "lirik-per-kata",
+  "name": "Lirik Per Kata",
+  "version": "1.0.0",
+  "description": "Menambah sumber lirik per kata gratis: AMLL TTML DB (dicari lewat katalog Netease) dan Boidu. Perlu Lantun 2.2812.181500 atau lebih baru.",
+  "author": "abdullpg",
+  "permissions": [
+    "lyrics",
+    "network"
+  ],
+  "hosts": [
+    "music.163.com",
+    "raw.githubusercontent.com",
+    "lyrics-api.boidu.dev"
+  ]
+}
