@@ -3,8 +3,8 @@
   "api": 2,
   "id": "saring-versi",
   "name": "Saring Versi",
-  "version": "1.0.0",
-  "description": "Melewati versi yang tidak kamu minta: sped up, slowed, nightcore, 8D, live, karaoke, remix.",
+  "version": "1.1.0",
+  "description": "Melewati versi yang tidak kamu minta: sped up, slowed, nightcore, 8D, live, karaoke, remix, cover, bass boosted, DJ TikTok.",
   "author": "abdullpg",
   "permissions": [
     "toast",

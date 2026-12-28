@@ -7,7 +7,7 @@ use lantun_plugin_api::{export_plugin, Action, Command, Event, Plugin, Reply, Wi
 use serde::{Deserialize, Serialize};
 
 /// Id, label, the words that give it away, on from the start.
-const KINDS: [(&str, &str, &[&str], bool); 6] = [
+const KINDS: [(&str, &str, &[&str], bool); 10] = [
     (
         "cepat",
         "Sped up dan nightcore",
@@ -30,12 +30,45 @@ const KINDS: [(&str, &str, &[&str], bool); 6] = [
         false,
     ),
     ("remix", "Remix", &["remix"], false),
+    // A bare "cover" is a word songs use for other things.
+    (
+        "cover",
+        "Cover",
+        &["(cover", "[cover", "- cover", "cover by", "cover version"],
+        false,
+    ),
+    (
+        "bass",
+        "Bass boosted dan reverb",
+        &["bass boost", "full bass", "reverb"],
+        false,
+    ),
+    (
+        "dj",
+        "DJ dan versi TikTok",
+        &[
+            "dj remix",
+            "dj tiktok",
+            "versi tiktok",
+            "tiktok version",
+            "jedag jedug",
+        ],
+        false,
+    ),
+    (
+        "panjang",
+        "Diulang berjam-jam",
+        &["1 hour", "1 jam", "10 hours"],
+        false,
+    ),
 ];
 
 #[derive(Serialize, Deserialize)]
 #[serde(default)]
 struct Settings {
     on: BTreeSet<String>,
+    /// How many songs have been skipped, for the panel.
+    skipped: u32,
 }
 
 impl Default for Settings {
@@ -46,6 +79,7 @@ impl Default for Settings {
                 .filter(|k| k.3)
                 .map(|k| k.0.to_string())
                 .collect(),
+            skipped: 0,
         }
     }
 }
@@ -67,15 +101,18 @@ impl Plugin for SaringVersi {
                 actions: vec![Action::OpenPanel],
                 ..Reply::default()
             },
-            Event::TrackChanged { track } if unwanted(&s, &track.title) => Reply {
-                actions: vec![
-                    Action::Toast {
-                        message: format!("Dilewati: {}", track.title),
-                    },
-                    Action::Skip,
-                ],
-                ..Reply::default()
-            },
+            Event::TrackChanged { track } if unwanted(&s, &track.title) => {
+                s.skipped = s.skipped.saturating_add(1);
+                Reply {
+                    actions: vec![
+                        Action::Toast {
+                            message: format!("Dilewati: {}", track.title),
+                        },
+                        Action::Skip,
+                    ],
+                    ..Reply::default()
+                }
+            }
             Event::Panel { .. } => panel(&s),
             Event::Input { id, value, .. } => {
                 if value == "true" {
@@ -109,6 +146,10 @@ fn panel(s: &Settings) -> Reply {
         label: k.1.into(),
         on: s.on.contains(k.0),
     }));
+    rows.push(Widget::Divider);
+    rows.push(Widget::Text {
+        text: format!("Sudah dilewati: {} lagu", s.skipped),
+    });
     Reply {
         panel: Some(rows),
         ..Reply::default()
@@ -145,5 +186,17 @@ mod tests {
         let kept = SaringVersi::handle(on, "").state.unwrap();
         assert!(skips("Sorai (Live at Jakarta)", &kept));
         assert!(!skips("Live and Let Die", &kept));
+    }
+
+    #[test]
+    fn new_kinds_start_off_and_skips_are_counted() {
+        assert!(!skips("Sorai (Cover)", ""));
+        assert!(!skips("Halu (Bass Boosted)", ""));
+        let track = Track {
+            title: "Halu (Sped Up)".into(),
+            ..Track::default()
+        };
+        let kept = SaringVersi::handle(Event::TrackChanged { track }, "").state;
+        assert!(kept.unwrap().contains("\"skipped\":1"));
     }
 }

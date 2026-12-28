@@ -16,6 +16,24 @@ examples and the sources of the official plugins. Ready-to-install builds live i
 
 The plugins' own interface is in Indonesian.
 
+## Built into Lantun
+
+No plugin needed for these:
+
+| Feature | How to use it |
+|---|---|
+| Word-by-word lyrics | Open the lyrics; order the sources in Settings > Lyrics |
+| Mini island | Appears when Lantun is out of focus; size and position in Settings > Island. Left alone for 10 seconds it tucks into a thin line |
+| Sound effects | The **Audio** page: equalizer, bass, reverb, compressor and more |
+| Wallpaper mode | Settings > Theater & wallpaper. On the desktop itself (early: Windows, macOS, Linux X11), through Wallpaper Engine or Lively, or in a browser |
+
+**On Linux with Wayland** the wallpaper can't be put on the desktop yet. Switch wallpaper mode on,
+copy the address, open it in a browser on the same computer and press F11.
+
+A ready wallpaper pack (with no key in it) is in
+[abdullpg/data, folder `wallpaper`](https://github.com/abdullpg/data/tree/main/wallpaper).
+The wallpaper address holds your private key: don't share or upload it.
+
 ## Writing a plugin
 
 You need [Rust](https://rustup.rs) and, once, `rustup target add wasm32-unknown-unknown`.

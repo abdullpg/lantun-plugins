@@ -14,6 +14,24 @@ sumber plugin resmi. Plugin yang sudah jadi dan tinggal dipasang ada di
 | `contoh/info-artis` | contoh bertanya ke internet, membuka tautan, dan menyimpan berkas |
 | `plugins/` | plugin resmi: [Saring Versi](plugins/saring-versi), [Salin Lirik](plugins/salin-lirik), [Cari di Web](plugins/cari-lagu) |
 
+## Yang sudah bawaan Lantun
+
+Tidak perlu plugin untuk ini:
+
+| Fitur | Cara memakai |
+|---|---|
+| Lirik per kata | Buka lirik; urutan sumbernya diatur di Settings > Lirik (Limusic, Unison, LyricsPlus, Kugou, dan lainnya) |
+| Mini island | Muncul saat Lantun tidak fokus; ukuran dan posisinya di Settings > Island. Didiamkan 10 detik, menyusut jadi garis tipis |
+| Efek suara | Halaman **Audio**: equalizer, bass, reverb, kompresor, dan lainnya |
+| Mode wallpaper | Settings > Theater & wallpaper. Bisa langsung di desktop (versi awal: Windows, macOS, Linux X11), lewat Wallpaper Engine atau Lively, atau dibuka di browser |
+
+**Di Linux Wayland** wallpaper belum bisa ditempel langsung. Nyalakan mode wallpaper, salin
+alamatnya, lalu buka di browser pada komputer yang sama dan tekan F11.
+
+Paket wallpaper siap pasang (tanpa kunci) ada di
+[abdullpg/data, folder `wallpaper`](https://github.com/abdullpg/data/tree/main/wallpaper).
+Alamat wallpaper berisi kunci pribadimu: jangan dibagikan atau diunggah.
+
 ## Membuat plugin
 
 Butuh [Rust](https://rustup.rs), lalu sekali saja `rustup target add wasm32-unknown-unknown`.
